@@ -1,0 +1,17 @@
+{
+  "name": "冬瓜TV (node-video-proxy)",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "server",
+      "command": "npm start",
+      "description": "Runs the 冬瓜TV Express server on http://localhost:3000. Serves the web UI from public/ and the API routes in server.js. Works without secrets; set TMDB_API_KEY in .env or as a secret for full metadata."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 3000
+    }
+  ]
+}
